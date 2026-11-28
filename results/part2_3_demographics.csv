@@ -1,0 +1,16 @@
+,full test set,adversarial 50,  of which conf. FP,  of which conf. FN
+n,1852.0,50.0,22.0,28.0
+mean age,34.6,44.0,33.0,52.6
+% age < 25,20.6,2.0,4.5,0.0
+% age 25–45,59.3,48.0,86.4,17.9
+% age > 45,20.0,50.0,9.1,82.1
+% male,81.3,76.0,90.9,64.3
+% African-American,51.7,50.0,77.3,28.6
+% Caucasian,33.3,38.0,18.2,53.6
+% Hispanic/Other,15.1,12.0,4.5,17.9
+mean priors,3.4,5.7,12.1,0.7
+% priors = 0,32.5,26.0,0.0,46.4
+% priors >= 5,25.2,44.0,100.0,0.0
+% felony charge,64.5,64.0,90.9,42.9
+% any juvenile record,13.7,22.0,50.0,0.0
+mean COMPAS decile,4.4,4.1,7.4,1.6

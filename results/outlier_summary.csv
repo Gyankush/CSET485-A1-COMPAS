@@ -1,0 +1,7 @@
+,min,median,max,skew,IQR outliers (n),IQR outliers (%)
+age,18,31.0,96,0.93,51,0.8
+priors_count,0,1.0,38,2.41,492,8.0
+juv_fel_count,0,0.0,20,19.65,208,3.4
+juv_misd_count,0,0.0,13,10.93,352,5.7
+juv_other_count,0,0.0,9,6.61,461,7.5
+los_days,-1,1.0,799,6.55,1154,18.7

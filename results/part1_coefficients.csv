@@ -1,0 +1,12 @@
+,"Model A (OLS, decile pts per 1 SD / per dummy)","Model B (logit, log-odds per 1 SD / per dummy)"
+age,-1.162,-0.495
+priors_count,1.116,0.726
+juv_fel_count,0.126,0.036
+juv_misd_count,0.064,-0.026
+juv_other_count,0.171,0.161
+log_los,0.512,0.227
+male,-0.158,0.328
+felony,0.349,0.181
+race_Caucasian,-0.529,-0.041
+race_Hispanic,-1.003,-0.344
+race_Other,-1.285,-0.162
